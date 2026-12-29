@@ -116,8 +116,8 @@ tailwind.config = {
         <div class='space-y-3.5' id='tbHomeTabPanel'>
             <!-- Hero Card -->
             <section class='relative overflow-hidden bg-gradient-to-br from-sky-500 via-blue-500 to-indigo-500 rounded-3xl p-5 text-white shadow-lg shadow-sky-500/20 text-center space-y-2'>
-                <div class='absolute -top-8 -right-8 w-28 h-28 rounded-full bg-white/10 pointer-events-none'/>
-                <div class='absolute -bottom-10 -left-8 w-32 h-32 rounded-full bg-white/10 pointer-events-none'/>
+                <div class='absolute -top-8 -right-8 w-28 h-28 rounded-full bg-white/10 pointer-events-none'></div>
+                <div class='absolute -bottom-10 -left-8 w-32 h-32 rounded-full bg-white/10 pointer-events-none'></div>
                 <div class='relative z-10 space-y-1.5'>
                     <span class='inline-block px-3 py-1 rounded-full bg-white/20 backdrop-blur-xs text-[11px] font-semibold text-white' id='tbHomeFullDate'>Senin, 28 Desember 2026</span>
                     <p class='text-3xl font-extrabold tracking-tight leading-tight text-white m-0' id='tbHomeAgeText'>24 Hari</p>
@@ -131,7 +131,7 @@ tailwind.config = {
             </section>
 
             <!-- Pengingat Imunisasi (Otomatis H-3 s/d terlewat) -->
-            <div class='hidden' id='tbHomeVaccineReminder'/>
+            <div class='hidden' id='tbHomeVaccineReminder'></div>
 
             <!-- Ringkasan Hari Ini (Grid 2x2 Interaktif) -->
             <section class='grid grid-cols-2 gap-3'>
@@ -235,14 +235,14 @@ tailwind.config = {
                     <h2 class='text-xs font-extrabold text-slate-800 m-0'>Aktivitas Terakhir</h2>
                     <span class='text-[10px] font-semibold text-slate-500 bg-slate-100 px-2 py-0.5 rounded-full'>3 terbaru hari ini</span>
                 </div>
-                <div class='space-y-2' id='tbHomeRecentList'/>
+                <div class='space-y-2' id='tbHomeRecentList'></div>
             </section>
         </div>
 
         <!-- PANEL 1: MINUM SUSU -->
         <div class='hidden space-y-4' id='tbMilkTabPanel'>
             <!-- Banner Konteks Tanggal Aktif / Edit -->
-            <div class='hidden rounded-2xl px-3.5 py-2.5 border flex items-center justify-between gap-2' id='tbMilkDateBanner'/>
+            <div class='hidden rounded-2xl px-3.5 py-2.5 border flex items-center justify-between gap-2' id='tbMilkDateBanner'></div>
 
             <section class='bg-gradient-to-br from-baby-500 to-baby-600 rounded-3xl p-5 text-white shadow-lg shadow-baby-500/20 relative overflow-hidden'>
                 <div class='relative z-10'>
@@ -260,7 +260,7 @@ tailwind.config = {
                             <p class='text-[11px] text-baby-100/90 mt-0.5' id='tbSummaryLastAgo'>Belum ada data</p>
                         </div>
                     </div>
-                    <div class='h-px bg-white/15 my-4'/>
+                    <div class='h-px bg-white/15 my-4'></div>
                     <div class='grid grid-cols-3 gap-2'>
                         <div class='bg-white/15 backdrop-blur-sm rounded-2xl p-2.5 text-center'>
                             <p class='text-[10px] text-baby-100 font-medium uppercase tracking-wider'>Frekuensi</p>
@@ -320,7 +320,7 @@ tailwind.config = {
                     <!-- Timer DBF Langsung -->
                     <div class='hidden flex items-center justify-between gap-2 p-2.5 rounded-xl bg-rose-50/80 border border-rose-200/80' id='tbDbfTimerBar'>
                         <div class='flex items-center gap-2 min-w-0'>
-                            <span class='w-2.5 h-2.5 rounded-full bg-rose-400 shrink-0' id='tbDbfTimerDot'/>
+                            <span class='w-2.5 h-2.5 rounded-full bg-rose-400 shrink-0' id='tbDbfTimerDot'></span>
                             <div class='leading-tight'>
                                 <p class='text-[10px] font-bold text-rose-700 uppercase tracking-wide m-0'>Timer DBF</p>
                                 <p class='text-sm font-extrabold text-rose-800 tabular-nums m-0' id='tbDbfTimerDisplay'>00:00</p>
@@ -356,7 +356,7 @@ tailwind.config = {
                     <h2 class='text-sm font-bold text-slate-800 m-0'>Perbandingan 3 Hari</h2>
                     <span class='text-[10px] font-semibold text-baby-600 bg-baby-50 px-2 py-0.5 rounded-full'>2 hr lalu s/d hari ini</span>
                 </div>
-                <div class='grid grid-cols-3 gap-2' id='tbMilkComparisonGrid'/>
+                <div class='grid grid-cols-3 gap-2' id='tbMilkComparisonGrid'></div>
             </section>
 
             <section class='space-y-2.5'>
@@ -364,7 +364,7 @@ tailwind.config = {
                     <h2 class='text-sm font-bold text-slate-800 m-0 truncate' id='tbMilkHistoryHeading'>Riwayat Jam Minum</h2>
                     <span class='text-[11px] font-semibold text-slate-500 bg-slate-200/70 px-2 py-0.5 rounded-full shrink-0' id='tbHistoryBadgeCount'>0 catatan</span>
                 </div>
-                <div class='space-y-2.5' id='tbHistoryList'/>
+                <div class='space-y-2.5' id='tbHistoryList'></div>
                 <div class='hidden bg-white rounded-3xl border border-dashed border-baby-200 p-8 text-center' id='tbEmptyState'>
                     <p class='text-sm font-bold text-slate-700'>Belum ada catatan di tanggal ini</p>
                 </div>
@@ -374,7 +374,7 @@ tailwind.config = {
         <!-- PANEL 2: GANTI POPOK -->
         <div class='hidden space-y-4' id='tbDiaperTabPanel'>
             <!-- Banner Konteks Tanggal Aktif / Edit -->
-            <div class='hidden rounded-2xl px-3.5 py-2.5 border flex items-center justify-between gap-2' id='tbDiaperDateBanner'/>
+            <div class='hidden rounded-2xl px-3.5 py-2.5 border flex items-center justify-between gap-2' id='tbDiaperDateBanner'></div>
 
             <section class='bg-gradient-to-br from-emerald-500 to-teal-600 rounded-3xl p-5 text-white shadow-lg shadow-emerald-500/20'>
                 <div class='flex items-start justify-between'>
@@ -391,7 +391,7 @@ tailwind.config = {
                         <p class='text-[11px] text-emerald-100/90 mt-0.5' id='tbDiaperLastAgo'>Belum ada data</p>
                     </div>
                 </div>
-                <div class='h-px bg-white/15 my-4'/>
+                <div class='h-px bg-white/15 my-4'></div>
                 <div class='grid grid-cols-3 gap-2'>
                     <div class='bg-white/15 rounded-2xl p-2.5 text-center'>
                         <p class='text-[10px] text-emerald-100 font-medium uppercase'>Pipis</p>
@@ -440,7 +440,7 @@ tailwind.config = {
                     <h2 class='text-sm font-bold text-slate-800 m-0'>Perbandingan 3 Hari</h2>
                     <span class='text-[10px] font-semibold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full'>2 hr lalu s/d hari ini</span>
                 </div>
-                <div class='grid grid-cols-3 gap-2' id='tbDiaperComparisonGrid'/>
+                <div class='grid grid-cols-3 gap-2' id='tbDiaperComparisonGrid'></div>
             </section>
 
             <section class='space-y-2.5'>
@@ -448,7 +448,7 @@ tailwind.config = {
                     <h2 class='text-sm font-bold text-slate-800 m-0 truncate' id='tbDiaperHistoryHeading'>Riwayat Ganti Popok</h2>
                     <span class='text-[11px] font-semibold text-slate-500 bg-slate-200/70 px-2 py-0.5 rounded-full shrink-0' id='tbDiaperHistoryBadgeCount'>0 catatan</span>
                 </div>
-                <div class='space-y-2.5' id='tbDiaperHistoryList'/>
+                <div class='space-y-2.5' id='tbDiaperHistoryList'></div>
                 <div class='hidden bg-white rounded-3xl border border-dashed border-emerald-200 p-8 text-center' id='tbDiaperEmptyState'>
                     <p class='text-sm font-bold text-slate-700'>Belum ada catatan ganti popok</p>
                 </div>
@@ -540,7 +540,7 @@ tailwind.config = {
                         <button class='hidden w-full py-1.5 rounded-xl bg-slate-200/70 hover:bg-slate-200 text-slate-700 font-bold text-[11px] transition' id='tbCancelSickEditBtn' type='button'>Batal Edit</button>
                     </form>
 
-                    <div class='space-y-2' id='tbSickHistoryList'/>
+                    <div class='space-y-2' id='tbSickHistoryList'></div>
                 </div>
 
                 <!-- SUB-TAB: IMUNISASI -->
@@ -549,7 +549,7 @@ tailwind.config = {
                         <span class='text-xs font-bold text-slate-700'>Jadwal Imunisasi (IDAI)</span>
                         <span class='text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200/70 px-2 py-0.5 rounded-full' id='tbVaccineProgressBadge'>0 / 10 selesai</span>
                     </div>
-                    <div class='space-y-2' id='tbVaccineList'/>
+                    <div class='space-y-2' id='tbVaccineList'></div>
                 </div>
 
                 <!-- SUB-TAB: JAM TIDUR -->
@@ -582,7 +582,7 @@ tailwind.config = {
                         <button class='hidden w-full py-1.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-600 font-bold text-[11px] transition' id='tbCancelSleepEditBtn' type='button'>Batal Edit</button>
                     </form>
 
-                    <div class='space-y-1.5' id='tbSleepHistoryList'/>
+                    <div class='space-y-1.5' id='tbSleepHistoryList'></div>
                 </div>
             </section>
         </div>
@@ -739,7 +739,7 @@ tailwind.config = {
         </form>
         <div class='pt-2 border-t border-slate-100 space-y-1.5'>
             <p class='text-[10px] font-bold text-slate-500 uppercase tracking-wide m-0'>Riwayat Penimbangan</p>
-            <div class='max-h-36 overflow-y-auto space-y-1.5 pr-0.5' id='tbGrowthHistoryList'/>
+            <div class='max-h-36 overflow-y-auto space-y-1.5 pr-0.5' id='tbGrowthHistoryList'></div>
         </div>
     </div>
 </div>
@@ -774,15 +774,15 @@ tailwind.config = {
                     <h4 class='text-xs font-bold text-baby-700 m-0 flex items-center gap-1.5'><span>🍼</span> Riwayat Minum</h4>
                     <span class='text-[10px] font-bold text-baby-700 bg-baby-50 px-2 py-0.5 rounded-full' id='tbDayDetailMilkBadge'>0 kali</span>
                 </div>
-                <div class='space-y-1.5' id='tbDayDetailMilkList'/>
+                <div class='space-y-1.5' id='tbDayDetailMilkList'></div>
             </div>
-            <div class='h-px bg-slate-100'/>
+            <div class='h-px bg-slate-100'></div>
             <div class='space-y-2'>
                 <div class='flex items-center justify-between'>
                     <h4 class='text-xs font-bold text-emerald-700 m-0 flex items-center gap-1.5'><span>🧹</span> Riwayat Ganti Popok</h4>
                     <span class='text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full' id='tbDayDetailDiaperBadge'>0 kali</span>
                 </div>
-                <div class='space-y-1.5' id='tbDayDetailDiaperList'/>
+                <div class='space-y-1.5' id='tbDayDetailDiaperList'></div>
             </div>
         </div>
         <div class='px-5 py-3 border-t border-slate-100 bg-slate-50/70 shrink-0'>
@@ -791,7 +791,7 @@ tailwind.config = {
     </div>
 </div>
 
-<div class='hidden p-8 text-slate-800' id='tbPrintReportArea'/>
+<div class='hidden p-8 text-slate-800' id='tbPrintReportArea'></div>
 
     <!-- Toast Notifikasi (Sejajar & di dalam frame aplikasi) -->
     <div class='fixed bottom-20 left-1/2 -translate-x-1/2 w-full max-w-md px-4 z-50 pointer-events-none hidden no-print flex justify-center' id='tbToastContainer'>
