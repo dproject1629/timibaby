@@ -1,2 +1,2 @@
 # timibaby
-Timi Baby - Aplikasi pendamping pertumbuhan bayi
+Timi Baby - Aplikasi Pendamping Pertumbuhan Bayi
